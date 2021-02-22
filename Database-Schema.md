@@ -11,7 +11,7 @@
 | `hashedPassword`  | string    | not null                  |
 | `firstname`       | string    | not null                  |
 | `lastname`        | string    | not null                  |
-| `profilePic`      | string    | not null                  |
+| `profilePic`      | string    | not null                  |(will be implemented later)
 | `createdAt`       | datetime  | not null                  |
 | `updatedAt`       | datetime  | not null                  |
 
