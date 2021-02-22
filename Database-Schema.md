@@ -1,4 +1,4 @@
-![database schema](https://i.gyazo.com/153b350e29104376ff37de03893e363f.png)
+![database schema](https://i.gyazo.com/01bdc971b76f4b716572bec3d2ad43f0.png)
 
 
 ## `Users`
@@ -9,9 +9,9 @@
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
 | `hashedPassword`  | string    | not null                  |
-| `firstname`       | datetime  | not null                  |
-| `lastname`        | datetime  | not null                  |
-| `profilePic`      | datetime  | not null                  |
+| `firstname`       | string    | not null                  |
+| `lastname`        | string    | not null                  |
+| `profilePic`      | string    | not null                  |
 | `createdAt`       | datetime  | not null                  |
 | `updatedAt`       | datetime  | not null                  |
 
@@ -33,6 +33,8 @@
 | `updatedAt`       | datetime  | not null                  |
 
 - Sequelize `belongsTo` `Users` association
+- Sequelize `belongsTo` `Users` association
+
 
 ## `Reviews`
 
