@@ -1,1 +1,1 @@
-[adf](<iframe width="560" height="315" src='https://dbdiagram.io/embed/60335dc5fcdcb6230b20deea'> </iframe>)
+[adf](https://dbdiagram.io/embed/60335dc5fcdcb6230b20deea)
