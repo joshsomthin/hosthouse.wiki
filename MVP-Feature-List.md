@@ -22,7 +22,7 @@ Minimum Viable Product Feature List
 
 ## 4. Bookings
 
-- Users are able to book a reservation for a spot within certain availability.
+- Users are able to book a reservation for a spot within availability range.
 
 ## 5. Search
 
