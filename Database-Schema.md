@@ -33,7 +33,13 @@
 | `updatedAt`       | datetime  | not null                  |
 
 - Sequelize `belongsTo` `Users` association
-- Sequelize `belongsTo` `Users` association
+- Sequelize `hasMany` `Reviews` association
+- Sequelize `hasOne` `Homes` association
+- Sequelize `hasOne` `Locations` association
+- Sequelize `hasMany` `Amenities` association
+
+
+
 
 
 ## `Reviews`
