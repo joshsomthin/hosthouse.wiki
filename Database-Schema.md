@@ -1,1 +1,1 @@
-[adf](https://dbdiagram.io/embed/60335dc5fcdcb6230b20deea)
+![database schema](https://i.gyazo.com/9acdf2dbca122d9747f675cef573e187.png)
