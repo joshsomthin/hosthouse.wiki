@@ -12,7 +12,7 @@ Minimum Viable Product Feature List
 
 ## 3. Spots
 
-- Logged in users can create Spots to advertise their bed n breakfast for business
+- Logged in users (with host privilege) can create Spots to advertise their bed n breakfast for business(posting to be added)
 - Spots will have:
   - Post Title
   - Post body
