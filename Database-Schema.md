@@ -1,4 +1,4 @@
-![database schema](https://i.gyazo.com/01bdc971b76f4b716572bec3d2ad43f0.png)
+![database schema](https://i.gyazo.com/0af4fbedfde56977bc1ac0f2fa527be5.png)
 
 
 ## `Users`
