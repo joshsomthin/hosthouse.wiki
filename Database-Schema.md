@@ -62,12 +62,12 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `spotId`          | integer   | not null,                 |
+| `homeId`          | integer   | not null,                 |
 | `amenity`         | string    | not null,                 |
 | `createdAt`       | datetime  | not null                  |
 | `updatedAt`       | datetime  | not null                  |
 
-- Sequelize `belongsTo` `Spots` association
+- Sequelize `belongsTo` `Homes` association
 
 ## `Bookings`
 
@@ -84,19 +84,6 @@
 | `updatedAt`       | datetime  | not null                  |
 
 - Sequelize `belongsTo` `Users` association
-- Sequelize `belongsTo` `Spots` association
-
-## `Locations`
-
-| column name       | data type | details                   |
-|:------------------|:---------:|:--------------------------|
-| `id`              | integer   | not null, primary key     |
-| `spotId`          | integer   | not null, foreign key     |
-| `latitude`        | decimal   | not null,                 |
-| `longitude`       | decimal   | not null,                 |
-| `createdAt`       | datetime  | not null                  |
-| `updatedAt`       | datetime  | not null                  |
-
 - Sequelize `belongsTo` `Spots` association
 
 ## `Images`
@@ -122,6 +109,8 @@
 | `type`            | string    | not null,                 |
 | `beds`            | integer   | not null,                 |
 | `baths`           | integer   | not null,                 |
+| `latitude`        | decimal   | not null,                 |
+| `longitude`       | decimal   | not null,                 |
 | `createdAt`       | datetime  | not null                  |
 | `updatedAt`       | datetime  | not null                  |
 
