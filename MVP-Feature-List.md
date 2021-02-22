@@ -26,7 +26,7 @@ Minimum Viable Product Feature List
 
 ## 5. Search
 
--Users are able to search for spots by city, state or zip code and get back a list of available spots
+- Users are able to search for spots by city, state or zip code and get back a list of available spots
 
 ## 6. Reviews
 - Logged in users are able to post reviews on spots. 
