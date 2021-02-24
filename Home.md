@@ -1,4 +1,4 @@
 Welcome to the Airbnb-clone wiki!
 
 This project is based off of Airbnb.
-Airbed-n-breakfast represents a clone of  Airbnb that actually specifically looks for places based on what Airbnb stands for Air bed n breakfast. The app allows you to search bread n breakfast places in your area and create bookings for them.
+HostHouse represents a clone of  Airbnb that actually specifically looks for houses that are optimal for hosting parties of different varieties. The app allows you to search for places in your area that are willing to host various types of events and create bookings for them.
